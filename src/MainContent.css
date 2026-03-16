@@ -1,0 +1,24 @@
+.MainContent h2 {
+    font-weight: 500;
+    margin: 0 20%;
+}
+
+.Load {
+    background-color: #D9D9D9;
+    margin: 0 20%;
+    padding: 15%;
+    cursor: pointer;
+}
+
+.Load:hover {
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 0.5);
+}
+
+.Button {
+    background-color: #09FF04;
+    font-size: 1.1em;
+}
+
+.Load div {
+    font-size: 1.2em;
+}

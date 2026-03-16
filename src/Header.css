@@ -1,0 +1,8 @@
+.Header {
+    text-align: center;
+    border-bottom: solid;
+}
+
+.Header h1 {
+    font-weight: 500;
+}

@@ -1,0 +1,10 @@
+Truck
+Horse
+Frog
+Dog
+Deer
+Cat
+Car
+Boat
+Bird
+Airplane
