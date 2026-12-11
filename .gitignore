@@ -1,0 +1,6 @@
+node_modules/
+build/
+api/venv/
+api/images/
+api/temp/
+__pycache__/
