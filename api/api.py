@@ -14,17 +14,20 @@ from tensorflow.lite.python.interpreter import Interpreter
 import matplotlib
 import matplotlib.pyplot as plt
 
-PATH_TO_IMAGES='./venv/images/test'   # Path to test images folder
-PATH_TO_MODEL='./venv/custom_model_lite/detect.tflite'   # Path to .tflite model file
-PATH_TO_LABELS='./venv/labelmap.txt'   # Path to labelmap.txt file
-PATH_TO_TEMP = './venv/temp'
+PATH_TO_IMAGES='./images/test'   # Path to test images folder
+PATH_TO_MODEL='./custom_model_lite/detect.tflite'   # Path to .tflite model file
+PATH_TO_LABELS='./labelmap.txt'   # Path to labelmap.txt file
+PATH_TO_TEMP = './temp'
 heightVid = 0
 widthVid = 0
 framesCount = 0
 
 
+os.makedirs(PATH_TO_IMAGES, exist_ok=True)
+os.makedirs(PATH_TO_TEMP, exist_ok=True)
+
 app = Flask(__name__)
-app.config['UPLOAD_FOLDER'] = './venv/images/test'
+app.config['UPLOAD_FOLDER'] = './images/test'
 app.config['DOWNLOAD_FOLDER'] = './temp'
 ALLOWED_EXTENSIONS = {'png', 'jpg', 'jpeg', 'bmp', 'mp4'}
 
@@ -220,4 +223,4 @@ def predict(modelpath=PATH_TO_MODEL, imgpath=PATH_TO_IMAGES, lblpath=PATH_TO_LAB
 cors = CORS(app, resources={'/*':{'origins': 'http://localhost:3000'}}) 
 
 if __name__ == "__main__":
-    app.run()
+    app.run()
